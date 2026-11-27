@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortPeek | System Inspector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+   <header>
+     <div class="logo">PORT<span>PEEK</span></div>
+     <div class="status">DEMO MODE</div>
+   </header>
+
+   <section class="terminal">
+     <div class="terminal-top">
+       <span>portpeek@demo:~</span>
+       <span>v1.0</span>
+     </div>
+
+     <div class="welcome">
+       <h1>PortPeek</h1>
+       <p>Linux System & USB Inspector</p>
+       <p class="muted">Interactive browser demo</p>
+     </div>
+
+     <nav>
+       <button onclick="showSystem()">01 - System Info</button>
+       <button onclick="showUSB()">02 - USB Inspector</button>
+       <button class="locked" disabled>03 - Network Inspector 🔒</button>
+     </nav>
+
+     <section id="output">
+       <p class="muted">Select a module to begin...</p>
+     </section>
+   </section>
+
+   <footer>PortPeek Web Demo</footer>
+ </main>
+
+ <script src="script.js"></script>
+</body>
+</html>
